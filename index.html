@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sonam ✦ Portfolio — Eat · Sleep · Repeat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Layered pastel gradient & subtle risograph paper grain -->
+  <div class="pastel-backdrop" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="ambient-sparkles" id="ambientSparkles" aria-hidden="true"></div>
+  <div class="transition-veil" id="transitionVeil" aria-hidden="true"></div>
+
+  <!-- Top Editorial Metadata Bar -->
+  <header class="top-header">
+    <span class="meta-tag meta-left">/Eat · Sleep · Repeat/</span>
+    <span class="meta-tag meta-center">/Cozy Vibes/</span>
+    <span class="meta-tag meta-right">/Sonam - @sonam/</span>
+  </header>
+
+  <!-- 3-Page Interactive Stage -->
+  <main class="pages-stage">
+    <!-- ==================== PAGE 1: WELCOME ==================== -->
+    <section class="portfolio-page active" id="page-welcome" data-page="welcome">
+      <div class="hero-cover">
+        <div class="title-lockup">
+          <span class="year-tag">/2026/</span>
+          <h1 class="portfolio-wordmark" aria-label="PORTFOLIO">
+            <span class="letter" style="--idx: 0">P</span>
+            <span class="letter" style="--idx: 1">O</span>
+            <span class="letter" style="--idx: 2">R</span>
+            <span class="letter" style="--idx: 3">T</span>
+            <span class="letter" style="--idx: 4">F</span>
+            <span class="letter" style="--idx: 5">O</span>
+            <span class="letter" style="--idx: 6">L</span>
+            <span class="letter-i-wrap">
+              <svg class="title-sparkle" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+                <path d="M32 2C34.5 22 42 29.5 62 32C42 34.5 34.5 42 32 62C29.5 42 22 34.5 2 32C22 29.5 29.5 22 32 2Z" />
+              </svg>
+              <span class="letter" style="--idx: 7">I</span>
+            </span>
+            <span class="letter" style="--idx: 8">O</span>
+          </h1>
+        </div>
+
+        <!-- Peeking Character Pill + Floating 3D Eat / Sleep / Repeat Cubes -->
+        <div class="peek-stage" id="peekStage">
+          <!-- Interactive Speech Bubble -->
+          <div class="speech-bubble" id="speechBubble" aria-live="polite">
+            hi, i'm sonam! ✦
+          </div>
+
+          <div class="cube cube-sm-left" data-depth="0.55" data-top="♡" title="Snack mode">Eat</div>
+          <div class="cube cube-lg-left" data-depth="1.15" data-top="24/7" title="Core Skill #1: Eat">Eat</div>
+          <div class="cube cube-sm-right" data-depth="0.65" data-top="∞" title="Core Skill #3: Repeat">Repeat</div>
+          <div class="cube cube-lg-right" data-depth="1.2" data-top="zZz" title="Core Skill #2: Sleep">Sleep</div>
+
+          <div class="peek-pill" id="peekPill" title="Boop Sonam for sparkles!">
+            <div class="avatar-wrap">
+              <video
+                id="avatarVideo"
+                class="avatar-video"
+                src="assets/sonam-peek.mp4"
+                poster="assets/sonam-peek.jpg"
+                autoplay
+                loop
+                muted
+                playsinline
+                aria-label="Sonam's animated peeking chibi character"
+              ></video>
+            </div>
+            <button
+              type="button"
+              class="sound-toggle"
+              id="soundToggle"
+              aria-label="Toggle video sound"
+              title="Toggle cute chime sound"
+            >
+              🔇
+            </button>
+            <div class="peek-sparkles" aria-hidden="true">
+              <span class="mini-sparkle s1">✦</span>
+              <span class="mini-sparkle s2">♡</span>
+              <span class="mini-sparkle s3">zZz</span>
+              <span class="mini-sparkle s4">✧</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="welcome-label">/WELCOME, I'M SONAM/</p>
+        <p class="hero-subtitle">
+          Powered by sweet snacks, Olympic-level naps, and cozy pastel dreams — perfecting the art of
+          <strong>Eat · Sleep · Repeat</strong> every single day.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-cute btn-primary" data-go="works">
+            <span>See My Routine</span>
+            <span>✦</span>
+          </button>
+          <button class="btn-cute btn-ghost" data-go="about">
+            <span>Meet Sonam</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: CORE SKILLS & DAILY LORE ==================== -->
+    <section class="portfolio-page" id="page-works" data-page="works">
+      <div class="section-shell">
+        <div class="section-header">
+          <p class="section-kicker">/02 · CORE SKILLS/</p>
+          <h2 class="section-title">Eat · Sleep · Repeat</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter Sonam's skills">
+          <button class="filter-chip active" data-filter="all">/All/</button>
+          <button class="filter-chip" data-filter="eat">/Eat/</button>
+          <button class="filter-chip" data-filter="sleep">/Sleep/</button>
+          <button class="filter-chip" data-filter="repeat">/Repeat/</button>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <!-- Card 1: EAT -->
+          <article
+            class="work-card"
+            data-category="eat"
+            data-title="Strawberry Boba & Snack Quests"
+            data-year="Skill 01 · Eat"
+            data-tools="Sweet Treats, Midnight Snacks, Iced Boba"
+            data-colors="#F28D9E,#FFD6DF,#FAF4E4,#2D2327"
+            data-story="Sonam's top priority: hunting down the cutest strawberry pastries, iced milk teas, and midnight snacks with zero regrets."
+          >
+            <div class="work-thumb thumb-rose">
+              <span class="work-badge">Eat 🍓</span>
+              <svg class="art-bob" width="115" height="115" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                <!-- Cute Boba Cup -->
+                <rect x="40" y="36" width="40" height="58" rx="12" fill="#FAF4E4" stroke="#2D2327" stroke-width="3" />
+                <path d="M40 58H80V82C80 88.6 74.6 94 68 94H52C45.4 94 40 88.6 40 82V58Z" fill="#F28D9E" opacity="0.72" />
+                <rect x="35" y="32" width="50" height="9" rx="4.5" fill="#FFCAD4" stroke="#2D2327" stroke-width="2.5" />
+                <path d="M64 14L60 32" stroke="#EB6D83" stroke-width="5" stroke-linecap="round" />
+                <circle cx="51" cy="82" r="4" fill="#2D2327" />
+                <circle cx="60" cy="85" r="4" fill="#2D2327" />
+                <circle cx="69" cy="81" r="4" fill="#2D2327" />
+                <circle cx="52" cy="50" r="2.2" fill="#2D2327" />
+                <circle cx="68" cy="50" r="2.2" fill="#2D2327" />
+                <path d="M57 53Q60 56 63 53" stroke="#2D2327" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="work-meta">
+              <h3 class="work-title">Strawberry Snack Quests</h3>
+              <p class="work-desc">Unmatched radar for cute cafés, boba runs, and cozy midnight treats.</p>
+              <div class="work-tools">
+                <span class="tool-dot">Eat</span>
+                <span class="tool-dot">100%</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: SLEEP -->
+          <article
+            class="work-card"
+            data-category="sleep"
+            data-title="Cloud-9 Nap Championship"
+            data-year="Skill 02 · Sleep"
+            data-tools="Fluffy Pillows, Blanket Burrito, Snooze Button"
+            data-colors="#FBC6D7,#FAF4E4,#EB6D83,#59454C"
+            data-story="Able to turn any couch, sunbeam, or soft pillow into a five-star dreamland in under 30 seconds. Five more minutes is a lifestyle."
+          >
+            <div class="work-thumb thumb-berry">
+              <span class="work-badge">Sleep 💤</span>
+              <svg class="art-float" width="120" height="110" viewBox="0 0 120 110" fill="none" aria-hidden="true">
+                <path d="M68 20C50 23 38 38 40 56C42 73 58 85 76 82C63 77 56 65 58 50C60 37 66 27 68 20Z" fill="#FAF4E4" stroke="#2D2327" stroke-width="2.5" />
+                <circle class="twinkle-svg" cx="84" cy="34" r="4.5" fill="#FFF" />
+                <circle class="twinkle-svg" cx="32" cy="70" r="3.5" fill="#FFF" opacity="0.9" />
+                <text x="74" y="64" fill="#FAF4E4" font-family="Quicksand, sans-serif" font-weight="800" font-size="14">zZ</text>
+              </svg>
+            </div>
+            <div class="work-meta">
+              <h3 class="work-title">Cloud-9 Nap Mastery</h3>
+              <p class="work-desc">Professional blanket burrito architect &amp; undefeated snooze champion.</p>
+              <div class="work-tools">
+                <span class="tool-dot">Sleep</span>
+                <span class="tool-dot">zZz</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: REPEAT -->
+          <article
+            class="work-card"
+            data-category="repeat"
+            data-title="The Endless Cozy Loop"
+            data-year="Skill 03 · Repeat"
+            data-tools="Good Mood, Sparkles, Zero Stress"
+            data-colors="#FFE2D2,#F59FAD,#FFFFFF,#2D2327"
+            data-story="Wake up cute, grab something delicious, take a well-deserved power nap, and happily do it all over again tomorrow."
+          >
+            <div class="work-thumb thumb-cream">
+              <span class="work-badge">Repeat 🔁</span>
+              <svg class="art-pulse" width="120" height="110" viewBox="0 0 120 110" fill="none" aria-hidden="true">
+                <path
+                  d="M39 55C39 44.5 47.5 36 58 36C65 36 70 40 76 48L80 54C84 60 88 64 93 64C100 64 106 58 106 51C106 44 100 38 93 38C87 38 82 42 78 47"
+                  transform="translate(-12 4)"
+                  stroke="#EB6D83"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M81 55C81 65.5 72.5 74 62 74C55 74 50 70 44 62L40 56C36 50 32 46 27 46C20 46 14 52 14 59C14 66 20 72 27 72C33 72 38 68 42 63"
+                  transform="translate(-2 4)"
+                  stroke="#2D2327"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path d="M60 18L62.5 25.5L70 28L62.5 30.5L60 38L57.5 30.5L50 28L57.5 25.5Z" fill="#EB6D83" />
+              </svg>
+            </div>
+            <div class="work-meta">
+              <h3 class="work-title">The Endless Cozy Loop</h3>
+              <p class="work-desc">Infinite cycle of comfy hoodies, sweet bites, and happy giggles.</p>
+              <div class="work-tools">
+                <span class="tool-dot">Repeat</span>
+                <span class="tool-dot">∞</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: BONUS COMBO -->
+          <article
+            class="work-card"
+            data-category="eat"
+            data-title="Cozy Picnic & Daydream Club"
+            data-year="Bonus · Eat & Sleep"
+            data-tools="Plushies, Pink Lemonade, Sunbeams"
+            data-colors="#F59FAD,#FFE2D2,#FAF4E4,#3B2C31"
+            data-story="When Eat and Sleep team up: a sunny picnic blanket loaded with snacks that slowly turns into an afternoon nap."
+          >
+            <div class="work-thumb thumb-peach">
+              <span class="work-badge">Eat + Sleep ✦</span>
+              <svg class="art-bob" width="120" height="110" viewBox="0 0 120 110" fill="none" aria-hidden="true">
+                <rect x="22" y="34" width="76" height="46" rx="23" fill="#F28D9E" stroke="#2D2327" stroke-width="2.5" />
+                <circle cx="48" cy="57" r="8" fill="#FAF4E4" />
+                <circle cx="72" cy="57" r="8" fill="#FAF4E4" />
+                <path d="M48 52L50 57L48 62L46 57Z" fill="#2D2327" />
+                <path d="M72 52L74 57L72 62L70 57Z" fill="#2D2327" />
+              </svg>
+            </div>
+            <div class="work-meta">
+              <h3 class="work-title">Cozy Picnic &amp; Daydreams</h3>
+              <p class="work-desc">Sunny snacks followed immediately by a golden-hour power nap.</p>
+              <div class="work-tools">
+                <span class="tool-dot">Eat</span>
+                <span class="tool-dot">Sleep</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: ABOUT SONAM & SAY HI ==================== -->
+    <section class="portfolio-page" id="page-about" data-page="about">
+      <div class="section-shell">
+        <div class="section-header">
+          <p class="section-kicker">/03 · MEET THE CUTIE/</p>
+          <h2 class="section-title">About Sonam</h2>
+        </div>
+
+        <div class="about-grid">
+          <aside class="polaroid-card">
+            <div class="polaroid-frame">
+              <img id="aboutAvatarImg" src="assets/sonam-sitting.jpg" alt="Sonam sitting chibi portrait" />
+            </div>
+            <h3 class="artist-name">Sonam ✦</h3>
+            <p class="artist-bio">
+              Hi! I'm <strong>Sonam</strong> — full-time cozy curator, snack connoisseur, and expert napper living life in pastel pink.
+            </p>
+
+            <!-- Animated Core Skill Meters -->
+            <div class="skill-meters">
+              <div class="meter-row">
+                <div class="meter-label"><span>🍓 Eat</span><span>100%</span></div>
+                <div class="meter-track"><div class="meter-fill" style="--w: 100%"></div></div>
+              </div>
+              <div class="meter-row">
+                <div class="meter-label"><span>💤 Sleep</span><span>100%</span></div>
+                <div class="meter-track"><div class="meter-fill" style="--w: 100%"></div></div>
+              </div>
+              <div class="meter-row">
+                <div class="meter-label"><span>🔁 Repeat</span><span>∞</span></div>
+                <div class="meter-track"><div class="meter-fill shimmer-fill" style="--w: 100%"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-pills">
+              <span class="skill-pill">🍓 Eat</span>
+              <span class="skill-pill">💤 Sleep</span>
+              <span class="skill-pill">🔁 Repeat</span>
+              <span class="skill-pill">✨ Cute Vibes</span>
+            </div>
+          </aside>
+
+          <div class="contact-card">
+            <form class="contact-form" id="contactForm">
+              <div class="input-group">
+                <label for="senderName">/Your Name/</label>
+                <input id="senderName" type="text" placeholder="e.g. Bestie or Snack Buddy" required />
+              </div>
+              <div class="input-group">
+                <label for="senderEmail">/Email Address/</label>
+                <input id="senderEmail" type="email" placeholder="you@sweetmail.com" required />
+              </div>
+              <div class="input-group">
+                <label for="senderMsg">/Send Sonam a Note/</label>
+                <textarea id="senderMsg" rows="4" placeholder="Bring snacks, say hi, or invite Sonam for coffee & naps..." required></textarea>
+              </div>
+              <button type="submit" class="btn-cute btn-primary" style="align-self: flex-start;">
+                <span>Send Love Note</span>
+                <span>✦</span>
+              </button>
+            </form>
+
+            <div class="social-row">
+              <button type="button" class="social-chip" id="copyEmailBtn">/Copy Sonam's Email/</button>
+              <a class="social-chip" href="#welcome" data-go="welcome">/Back to Cover/</a>
+              <span class="social-chip">/IG · @sonam/</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Bottom 3-Page Navigation Pill -->
+  <nav class="page-nav" aria-label="Portfolio pages">
+    <button class="nav-pill active" data-go="welcome">
+      <span class="nav-num">01</span>
+      <span>Welcome</span>
+    </button>
+    <button class="nav-pill" data-go="works">
+      <span class="nav-num">02</span>
+      <span>Skills</span>
+    </button>
+    <button class="nav-pill" data-go="about">
+      <span class="nav-num">03</span>
+      <span>Sonam</span>
+    </button>
+  </nav>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="workModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <p class="section-kicker" id="modalMeta">/Skill · Eat/</p>
+      <h3 class="artist-name" id="modalTitle" style="margin-top: 4px;">Skill Title</h3>
+      <p class="artist-bio" id="modalStory" style="margin-top: 10px;"></p>
+      <p style="font-size: 0.82rem; color: var(--pink-deep); font-weight: 700; margin-top: 12px;" id="modalTools"></p>
+      <div class="modal-swatches" id="modalSwatches"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
